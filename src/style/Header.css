@@ -1,0 +1,46 @@
+#header {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+    url('/src/assets/header-neroth5.png');
+    background-size: cover;
+    background-position: center; 
+    height: 100vh;
+    position: relative; 
+}
+
+#header-img {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    z-index: -3;
+    filter: brightness(55%);
+}
+
+#header-txt {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 50%;
+    top: 350px;
+    position: absolute;
+}
+#header-btn {
+    border: 0;
+    border-radius: 25px;
+    width: 170px;
+    height: 50px;
+    font-size: 1.1rem;
+    position: absolute;
+    top: 540px;
+    background-color: var(--accent-bg);
+}
+
+#header-btn:hover {
+    background-color: #131b29;
+    cursor: pointer;
+}

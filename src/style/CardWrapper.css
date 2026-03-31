@@ -1,0 +1,48 @@
+
+.card-container {
+    position: relative;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: var(--accent-bg); 
+    background-image: 
+        linear-gradient(rgba(233, 233, 233, 0.178) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(233, 233, 233, 0.178) 1px, transparent 1px);
+    background-size: 60px 60px;
+}
+.card-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:100px;
+    
+}
+
+#card-header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    color: var(--text);
+    width: 60%;
+    
+}
+
+.floating-text {
+    z-index: 1;
+    position: absolute;
+    opacity: 0.8;
+    color:var(--text);
+    font-size: 20px;
+}
+.scale {
+    top: -5px;
+    left: 25px
+}
+
+.dim {
+    bottom: -5px;
+    right: 25px;
+}

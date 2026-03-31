@@ -1,0 +1,64 @@
+#service-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100vh;
+}
+
+.service {
+    margin: 10px 70px 10px 70px;
+    padding: 10px;
+    display: flex;
+    border: solid 1px var(--accent-bg);
+    background-color: var(--accent-bg);
+    border-radius: 15px;
+    width: 55%;
+}
+
+.service-wrapper-right {
+    justify-content: flex-end;
+    text-align: right;
+    align-self: self-end;
+}
+
+.service > div {
+    width: 600px;
+    padding: 0px 30px 0px 30px;
+}
+
+.service > div > h2 {
+    color: var(--text);
+    
+}
+
+.service-img {
+    width: 230px;
+    height: 230px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.floating-icon {
+    z-index: -1;
+    width: 300px;
+    height: 300px;
+    position: absolute;
+    opacity: 0.78;
+}
+
+.skiss {
+    top:30px;
+    right: 500px;
+    rotate: 5deg;
+}
+.reno {
+    top:320px;
+    left: 540px;
+    rotate: -15deg;
+}
+.home {
+    bottom:30px;
+    right: 500px;
+    rotate: 10deg;
+}

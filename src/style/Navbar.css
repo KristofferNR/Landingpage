@@ -1,0 +1,22 @@
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 0 0 0;
+    gap: 35rem
+}
+
+#navigation {
+    display: flex;
+    gap: 2rem;
+}
+
+#navigation > a {
+    transition: ease-in-out;
+}
+
+#navigation > a:hover {
+    transform: scale(1.1);
+    color: var(--accent);
+    cursor: pointer;
+}
